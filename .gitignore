@@ -1,0 +1,22 @@
+# Lab PDF (kept locally only)
+MLOps Lab 8.pdf
+
+# Virtual environments
+venv/
+.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
